@@ -7,7 +7,7 @@ We are currently developing our website and social medias to spread our project,
 
 ### Page containing test measurements
 
-<a href="https://github.com/LucasKleaL/Sollarium/wiki/Test-Mesaures"></a>
+<a href="https://github.com/LucasKleaL/Sollarium/wiki/Test-Mesaures">Test Measurements</a>
 
 # Bem vindo a wiki do Cubesat Sollarium! 🛰️
 
@@ -19,4 +19,4 @@ Atualmente estamos desenvolvendo nosso site e redes sociais para a divulgação 
 
 ### Página contendo todas as medições
 
-<a href="https://github.com/LucasKleaL/Sollarium/wiki/Test-Mesaures"></a>
+<a href="https://github.com/LucasKleaL/Sollarium/wiki/Test-Mesaures">Medições de Teste</a>
