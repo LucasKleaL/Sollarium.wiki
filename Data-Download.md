@@ -1,5 +1,5 @@
 # The Data Download Page
-On this page we will disponibilize all data, obtained on firsts testes and further real mission's on estratosphere and possible on space!
+On this page we will disponibilize all data, obtained on firsts tests and further real mission's on estratosphere and possible on space!
 We are exited to do our project being reallity and we want to reach as many students as possible contribuing and participating on our mission, with this we want bring data from our planet to the people.
 
 ### Tests Data Download
