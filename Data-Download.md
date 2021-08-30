@@ -4,4 +4,4 @@ We are exited to do our project being reallity and we want to reach as many stud
 
 ### Tests Data Download
 
-<a href="https://github.com/LucasKleaL/Sollarium/blob/7c0f6adb4362ecff6fb3ef0fcccb6a1c73aca2c2/public/files/cubesat-measures/Dados02.csv" download>Data02</a>
+<a href="https://raw.githubusercontent.com/LucasKleaL/Sollarium/public/files/cubesat-measures/Dados02.csv">Data02</a>
