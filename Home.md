@@ -1,4 +1,4 @@
-# Welcome to the Cubesat Sollarium wiki! 🛰️
+# Welcome to the Sollarium Cubesat wiki! 🛰️
 On this page we will provide instructions and content for the community to interact with the data obtained with our cubesat.
 
 At the moment, our team is waiting for the announcement of the 2nd phase of the Brazilian Satellite Olympiad to continue the development of the satellite's subsystems and software.
