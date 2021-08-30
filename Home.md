@@ -17,6 +17,6 @@ No momento nossa equipe está aguardando a divulgação do edital da 2ª fase da
 
 Atualmente estamos desenvolvendo nosso site e redes sociais para a divulgação de nosso projeto, mas já realizamos algumas medições testes e obtivemos alguns dados interessantes que passaram por um processamento estatístico básico. Você já pode acessar e baixar os dados obtidos nas nossas medições.
 
-### Página contendo todas as medições
+### Página contendo as medições de teste
 
 <a href="https://github.com/LucasKleaL/Sollarium/wiki/Test-Mesaures">Medições de Teste</a>
