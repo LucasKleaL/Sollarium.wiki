@@ -10,3 +10,5 @@ But if you want more, you can download the data archieves on your computer and p
 <a href="https://github.com/LucasKleaL/Sollarium/tree/main/public/files/cubesat-measures">Get the data</a>
 
 #### Page to download the data
+
+<a href="https://github.com/LucasKleaL/Sollarium/wiki/Data-Download">Data Download Page</a>
