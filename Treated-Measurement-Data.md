@@ -2,7 +2,7 @@ On this page you will find treated data and data comparison with the measurement
 
 ### CO2 Measures Analasys
 
-On our three firts measurements, we found a interisting variation on CO2ppm levels.
+On our three first measurements, we found an interesting variation in CO2 ppm levels.
 
 CO2 levels on 23/08/2021
 <img src="https://github.com/LucasKleaL/Sollarium/blob/main/public/img/data-img/co2_plot_23-08-21.jpeg">
