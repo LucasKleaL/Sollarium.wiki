@@ -25,6 +25,6 @@ Atualmente estamos desenvolvendo nosso site e redes sociais para a divulgação 
 
 <a href="https://github.com/LucasKleaL/Sollarium/wiki/Test-Mesaures">Medições de Teste</a>
 
-### Página contendo dados tratados das medições
+### Página contendo dados tratados de medições
 
 <a href="https://github.com/LucasKleaL/Sollarium/wiki/Treated-Measurement-Data">Dados tratados</a>
