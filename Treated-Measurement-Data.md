@@ -12,7 +12,7 @@ CO2 levels on 23/08/2021
 CO2 levels on 25/08/2021
 <img src="https://github.com/LucasKleaL/Sollarium/blob/main/public/img/data-img/co2_plot_25-08-21.jpeg">
 
-Here on Brazil, near september is season of forest fires, already on late august already has registers of fire on the Amazon rain forest. The measure has been taken far from Amazon, on the south of the country, but even so the level of CO2 increased. Next is the map of the levels of CO2 on the contry map.
+Here on Brazil, near september is season of forest fires, on late august already has registers of fire on the Amazon rain forest. The measure has been taken far from Amazon, on the south of the country, but even so the level of CO2 increased. Next is the map of the levels of CO2 on the contry map.
 
 CO2 levels in Brazil's map on 25/08/2021
 <img src="https://github.com/LucasKleaL/Sollarium/blob/main/public/img/data-img/co2_brazil_map_22-08-21.jpeg">
